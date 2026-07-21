@@ -1,0 +1,10 @@
+{
+  "name": "iter",
+  "author": "glaphyre",
+  "description": "Lazy, Rust-inspired iterators for Luau",
+  "license": "MIT",
+  "platform": "roblox",
+  "root": "src/init.luau",
+  "version": "0.1.0",
+  "dependencies": {}
+}
